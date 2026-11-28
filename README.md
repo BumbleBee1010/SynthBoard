@@ -10,6 +10,12 @@ At first I laid the switches in a 3 by 3 grid on the left, and the rotary encode
 
 <img width="944" height="524" alt="Screenshot 2026-10-16 163836" src="https://github.com/user-attachments/assets/3955365b-3ea8-4033-940e-cd80103f6efe" />
 
+## Schematic
+The schematic was designed in EasyEDA and the parts found in the library. I used net ports to make it look neat and tidy.
+
+<img width="1059" height="592" alt="image" src="https://github.com/user-attachments/assets/f548031c-8f0f-48a6-b729-29c1f2bab4cb" />
+
+
 ## BOM
 I found parts cheaply in AliExpress and the PCB on JLCPCB. This way I can maximise my $30 budget.
 
