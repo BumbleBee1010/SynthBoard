@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 3 | Tier 1 | 16.75h | 6 |
+| Week 3 | Tier 1 | 17h | 6 |
 
 ## Contents
 
@@ -95,7 +95,7 @@ I added the files to my GitHub repository and also updated my README with images
 
 ### 2026-10-20: #Parts
 
-**2.5h**
+**2.75h**
 
 #Parts
 ## Research 
