@@ -8,13 +8,16 @@ At first I laid the switches in a 3 by 3 grid on the left, and the rotary encode
 
 <img width="948" height="662" alt="image" src="https://github.com/user-attachments/assets/dbe1d0a8-ac2a-4f59-8110-80688061fe7e" />
 
+*image of the PCB layout
 <img width="1007" height="639" alt="image" src="https://github.com/user-attachments/assets/4c22c78a-27a2-4470-8c01-9f72abbab269" />
 
+*model image of PCB (only had rp2040 zero model btw)
 ## Schematic
 The schematic was designed in EasyEDA and the parts found in the library. I used net ports to make it look neat and tidy, with each components having space around them.
 
 <img width="1059" height="592" alt="Schematic Diagram" src="https://github.com/user-attachments/assets/f548031c-8f0f-48a6-b729-29c1f2bab4cb" />
 
+*image of schematic diagram 
 ## BOM
 I found parts cheaply in AliExpress and the PCB on JLCPCB. This way I can maximise my $30 budget.
 
