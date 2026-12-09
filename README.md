@@ -33,4 +33,4 @@ I found parts cheaply in AliExpress and the PCB on JLCPCB. Unfortunately it is s
 | **Project Total** | | | | **$32.11** | |
 
 ## Code
-I have done some basic code but it will ne updated in future (couple weeks/months hopefully).
+I have done some basic code but it will be updated in future (couple weeks/months hopefully). Please note, I see no need to add an image along side the code.
