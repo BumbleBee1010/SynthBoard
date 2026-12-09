@@ -19,18 +19,18 @@ The schematic was designed in EasyEDA and the parts found in the library. I used
 
 *image of schematic diagram 
 ## BOM
-I found parts cheaply in AliExpress and the PCB on JLCPCB. This way I can maximise my $30 budget.
+I found parts cheaply in AliExpress and the PCB on JLCPCB. Unfortunately it is slightly over $30. The BOM is estimated pricing as of December 2026.
 
 
 | Item | Qty | Supplier | Cost/item | Total Cost | Link |
 | :--- | :---: | :--- | :---: | :---: | :--- |
-| Gateron Milky Yellow Pro Switches 5 Pin(21pcs) | 1 | AliExpress | $7.56 | $7.56 | [Link](https://www.aliexpress.com/item/1005006605714880.html) |
-| 20Pcs PBT Blank Keycaps | 1 | AliExpress | $5.55 | $5.55 | [Link](https://www.aliexpress.com/item/1005007683242914.html) |
-| RP2040-Zero Microcontroller | 1 | AliExpress | $3.21 | $3.21 | [Link](https://www.aliexpress.com/item/1005008738491752.html) |
-| 5PCS 20 Position Rotary Encoder EC11 blue with 15mm plum handle | 1 | AliExpress | $3.06 | $3.06 | [Link](https://www.aliexpress.com/item/1005007643925677.html) |
+| Gateron Milky Yellow Pro Switches 5 Pin(21pcs) | 2 | AliExpress | $4.87 | $4.87 | [Link](https://www.aliexpress.com/item/4001008223393.html) |
+| 20Pcs PBT Blank Keycaps | 1 | AliExpress | $5.56 | $5.56 | [Link](https://www.aliexpress.com/item/1005007683242914.html) |
+| RP2040-Zero Microcontroller | 1 | AliExpress | $3.22 | $3.22 | [Link](https://www.aliexpress.com/item/1005008738491752.html) |
+| 5PCS 20 Position Rotary Encoder EC11 blue with 15mm plum handle | 1 | AliExpress | $3.04 | $3.04 | [Link](https://www.aliexpress.com/item/1005007643925677.html) |
 | Synth macro pad PCB (x5) | 1 | Jlc3dp | $4.00 | $4.00 | [Link](https://jlc3dp.com/shopcart/cart?source=3D) |
-| Estimated total shipping | 1 | — | — | $5.04 | — |
-| **Project Total** | | | | **$28.42** | |
+| Estimated total shipping | 1 | — | — | $6.55 | — |
+| **Project Total** | | | | **$32.11** | |
 
 ## Code
 I have done some basic code but it will ne updated in future (couple weeks/months hopefully).
